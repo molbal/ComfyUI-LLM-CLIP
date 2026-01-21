@@ -30,7 +30,7 @@ This node converts your text prompt into SDXL conditioning.
 * **clip_bundle:** Connection from the Loader node.
 
 ## Usage
-![img.png](img.png)
+![img.png](assets/img.png)
 
 
 Connect the `CONDITIONING` output from the **LLM CLIP Text Encode** node to the `positive` or `negative` inputs of a KSampler. This replaces the standard CLIP Text Encode nodes.

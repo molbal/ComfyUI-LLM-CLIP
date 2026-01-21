@@ -1,0 +1,13 @@
+[project]
+name = "llm-clip"
+description = ""
+version = "1.0.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/molbal/ComfyUI-LLM-CLIP"
+
+[tool.comfy]
+PublisherId = "molbal"
+DisplayName = "ComfyUI-LLM-CLIP"
+Icon = "https://raw.githubusercontent.com/molbal/ComfyUI-LLM-CLIP/refs/heads/master/assets/icon.png"
